@@ -1,0 +1,12 @@
+{
+    "name": "student-management-system",
+    "version": "1.0.0",
+    "description": "A simple student management system using Node.js and Express.js without database",
+    "main": "app.js",
+    "scripts": {
+        "start": "node app.js"
+    },
+    "dependencies": {
+    "express": "^4.18.2"
+    }
+}
